@@ -173,5 +173,5 @@ All pages are protected with role-based access control.
 - 🎨 **Modern UI**: Clean, professional healthcare interface
 - 🔒 **Secure Authentication**: Client-side session management
 - 📊 **Dashboard Analytics**: View system statistics and metrics
-- 💾 **Data Persistence**: PostgreSQL database with connection pooling
+- 💾 **Data Persistence**: PostgreSQL database with connection  pooling.
 
